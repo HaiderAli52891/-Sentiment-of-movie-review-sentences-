@@ -4,7 +4,7 @@ A notebook-based study of **model interpretability and explanation faithfulness*
 
 The implementation is in [`Explainable_AI.ipynb`](Explainable_AI.ipynb) and is designed to run in Google Colab or a Python notebook environment.
 
-## Project Goals
+## Project Goals 
 
 The notebook investigates:
 
